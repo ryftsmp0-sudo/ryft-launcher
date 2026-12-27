@@ -1,18 +1,4 @@
 {
   "version": 1,
-  "event": {
-    "id": "1a2b6a4904e",
-    "name": "67",
-    "description": "67",
-    "server": "turtlesmp.life",
-    "mc": "1.21.11",
-    "loader": "fabric",
-    "mods": [],
-    "prizeType": "money",
-    "prize": "5,000 Shells",
-    "created": 1798360567886,
-    "prizeKind": "shells",
-    "starts": 1798423200000,
-    "ends": 1798430400000
-  }
+  "event": null
 }
